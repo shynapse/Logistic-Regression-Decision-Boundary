@@ -29,8 +29,7 @@ make_classification(
     n_informative=2,
     n_redundant=0,
     n_classes=2,
-    random_state=42
-)
+    random_state=42)
 ```
 
 Dataset characteristics:
